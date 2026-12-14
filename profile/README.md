@@ -56,7 +56,6 @@ Production-ready platforms spanning trading, banking, DeFi, treasury, risk manag
 | **[AlphaForge](https://github.com/QuantSingularity/AlphaForge)** | Production-grade quantitative trading platform with portfolio management, risk analytics, execution, and event-driven backtesting | C++ |
 | **[Ballast](https://github.com/QuantSingularity/Ballast)** | Treasury and liquidity management platform with cash forecasting, FX hedging, risk analytics, and payment approval workflows | C# |
 | **[FinovaBank](https://github.com/QuantSingularity/FinovaBank)** | Digital banking platform with core banking services, account management, and open banking API integration | Java |
-| **[PayNext](https://github.com/QuantSingularity/PayNext)** | Digital payment platform with multi-rail processing, reconciliation engine, and fraud screening integration | Java |
 | **[LendSmart](https://github.com/QuantSingularity/LendSmart)** | DeFi lending platform with Solidity smart contracts, ML credit scoring, and delinquency forecasting | JavaScript |
 | **[FinFlow](https://github.com/QuantSingularity/FinFlow)** | Financial workflow automation and orchestration platform with event-driven pipelines and approval routing | TypeScript |
 
