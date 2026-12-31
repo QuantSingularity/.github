@@ -33,30 +33,6 @@ QuantSingularity is an independent research and engineering lab working at the i
 |     <img src="https://raw.githubusercontent.com/QuantSingularity/.github/main/profile/assets/label-performance.svg" alt="Performance" width="200">     | Measurable benchmarks across latency, backtest metrics, and CI pipelines |
 |        <img src="https://raw.githubusercontent.com/QuantSingularity/.github/main/profile/assets/label-security.svg" alt="Security" width="200">        | Hardened smart contracts, dependency scanning, and continuous monitoring |
 
-## Featured: Parallax
-
-[**Parallax**](https://github.com/QuantSingularity/Parallax) records every money decision so that it can be replayed exactly, and re-run under new rules or a new model before they go live. It brings the other five platform services together.
-
-```mermaid
-flowchart LR
-    datasync[DataSync<br/>market data] --> parallax{{Parallax<br/>decide, record, replay}}
-    bridgex[BridgeX<br/>bank connections] --> parallax
-    parallax <--> clarium[Clarium<br/>rules and audit chain]
-    parallax <--> cortex[Cortex<br/>models and drift]
-    parallax -.-> vantage[Vantage<br/>traces and metrics]
-
-    classDef data fill:#0a1f6e,stroke:#8fa8ff,color:#ffffff
-    classDef core fill:#ffffff,stroke:#0a1f6e,color:#0a1f6e,stroke-width:4px
-    classDef check fill:#0a1f6e,stroke:#8fa8ff,color:#ffffff
-    classDef model fill:#0a1f6e,stroke:#8fa8ff,color:#ffffff
-    classDef watch fill:#061244,stroke:#8fa8ff,color:#ffffff,stroke-dasharray:4 3
-    class datasync,bridgex data
-    class parallax core
-    class clarium check
-    class cortex model
-    class vantage watch
-```
-
 ## Portfolio
 
 Our portfolio spans 71 open-source repositories across seven major domains: fullstack financial applications, platform infrastructure and core services, multi-agent AI frameworks, deep learning research, research anthologies, quantitative libraries and engines, and quantitative methods notebooks. Every project includes a dedicated README with examples, documentation, and demo instructions.
