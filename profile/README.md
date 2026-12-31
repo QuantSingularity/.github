@@ -26,7 +26,7 @@ To engineer rigorous and auditable intelligent systems for finance by integratin
 
 ## Portfolio
 
-Our portfolio spans 70 open-source repositories across seven major domains: fullstack financial applications, platform infrastructure and core services, multi-agent AI frameworks, deep learning research, research anthologies, quantitative libraries and engines, and quantitative methods notebooks. Every project includes a dedicated README with examples, documentation, and demo instructions.
+Our portfolio spans 71 open-source repositories across seven major domains: fullstack financial applications, platform infrastructure and core services, multi-agent AI frameworks, deep learning research, research anthologies, quantitative libraries and engines, and quantitative methods notebooks. Every project includes a dedicated README with examples, documentation, and demo instructions.
 
 ### Fullstack Financial Applications
 
@@ -62,7 +62,7 @@ Production-ready platforms spanning trading, banking, DeFi, treasury, risk manag
 
 ### Platform Infrastructure & Core Services
 
-Foundational tooling that powers data ingestion, ML operations, observability, compliance, and open banking connectivity across the QuantSingularity ecosystem.
+Foundational tooling that powers data ingestion, ML operations, observability, compliance, open banking connectivity, and auditable payment decisions across the QuantSingularity ecosystem.
 
 | Project | Description | Language |
 |---------|-------------|----------|
@@ -71,6 +71,7 @@ Foundational tooling that powers data ingestion, ML operations, observability, c
 | **[Vantage](https://github.com/QuantSingularity/Vantage)** | Observability stack with distributed tracing, metrics aggregation, alerting, and latency profiling for live systems | Python |
 | **[Clarium](https://github.com/QuantSingularity/Clarium)** | RegTech compliance module with rule-based screening, audit logging, regulatory report generation, and policy enforcement | Python |
 | **[BridgeX](https://github.com/QuantSingularity/BridgeX)** | Open banking connector with PSD2-compliant account data aggregation, consent management, and partner API adapters | TypeScript |
+| **[Parallax](https://github.com/QuantSingularity/Parallax)** | Decision and audit layer for payments with compliance screening, signed audit records, exact replay, what-if testing of new rules and models, and model drift protection | Python |
 
 ### Multi-Agent AI Frameworks
 
