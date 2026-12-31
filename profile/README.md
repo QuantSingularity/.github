@@ -66,12 +66,12 @@ Foundational tooling that powers data ingestion, ML operations, observability, c
 
 | Project | Description | Language |
 |---------|-------------|----------|
+| **[Parallax](https://github.com/QuantSingularity/Parallax)** | Decision and audit layer for payments with compliance screening, signed audit records, exact replay, what-if testing of new rules and models, and model drift protection | Python |
 | **[DataSync](https://github.com/QuantSingularity/DataSync)** | Market data layer for ingesting, normalizing, and distributing real-time and historical feeds across internal services | Python |
 | **[Cortex](https://github.com/QuantSingularity/Cortex)** | MLOps backbone with a feature store, model registry, drift detection, and automated retraining scheduler | Python |
 | **[Vantage](https://github.com/QuantSingularity/Vantage)** | Observability stack with distributed tracing, metrics aggregation, alerting, and latency profiling for live systems | Python |
 | **[Clarium](https://github.com/QuantSingularity/Clarium)** | RegTech compliance module with rule-based screening, audit logging, regulatory report generation, and policy enforcement | Python |
 | **[BridgeX](https://github.com/QuantSingularity/BridgeX)** | Open banking connector with PSD2-compliant account data aggregation, consent management, and partner API adapters | TypeScript |
-| **[Parallax](https://github.com/QuantSingularity/Parallax)** | Decision and audit layer for payments with compliance screening, signed audit records, exact replay, what-if testing of new rules and models, and model drift protection | Python |
 
 ### Multi-Agent AI Frameworks
 
